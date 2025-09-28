@@ -144,6 +144,15 @@ public class ElseIfStatementPractice {
         // else: "Stopped"
         int speed = 95;
         // Your code here:
+        if (speed > 120){
+            System.out.println("Very fast");
+        } else if (speed > 80){
+            System.out.println("Fast");
+        } else if (speed > 50) {
+            System.out.println("Moderate");
+        } else if (speed > 0) {
+            System.out.println("Stopped");
+        }
 
 
         // TODO 9: Password Strength
@@ -154,6 +163,15 @@ public class ElseIfStatementPractice {
         // else: "Weak"
         String password = "mypassword";
         // Your code here:
+        if (password.length() >= 12){
+            System.out.println("Very strong");
+        } else if (password.length() >= 8){
+            System.out.println("Strong");
+        } else if (password.length() >= 6){
+            System.out.println("Moderate");
+        } else {
+            System.out.println("Weak");
+        }
 
 
         // TODO 10: Student Performance
@@ -165,6 +183,15 @@ public class ElseIfStatementPractice {
         int studentScore = 88;
         int attendance = 90;
         // Your code here:
+        if (studentScore >= 90 && attendance >= 95){
+            System.out.println("Excellent");
+        } else if (studentScore >= 80 && attendance >= 85){
+            System.out.println("Good");
+        } else if (studentScore >= 70 && attendance >= 75){
+            System.out.println("Satisfactory");
+        } else {
+            System.out.println("Needs improvement");
+        }
 
     }
 }

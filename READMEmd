@@ -1,0 +1,14 @@
+# Java Syntax and Data Types Handson Practice
+
+**Nama:** [Chris maruli siagian]
+**NIM:** [2481004]
+**Kelas:** [Teknik Informatika]
+**Mata Kuliah:** Pemrograman Berorientasi Objek
+
+## Catatan Pembelajaran
+[Tulis 3-5 poin pembelajaran penting yang Anda dapatkan dari handson ini]
+1. pada penggunaan if hanya satu kondisi saja yang dicek.
+2. penggunaan if itu untuk mengecek apakah kondisinya true atau false.
+3. pada penggunaan else, jika pada bagian if salah maka else akan dijalankan.
+4. else if digunakan jika ada lebih dari satu kondisi dan bisa ada banyak else if.
+5. pada penggunaan switch harus ada break agar tidak terus lanjut ke case lain.
